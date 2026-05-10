@@ -1,0 +1,12 @@
+Metric,Value
+Original Rows,"541,909"
+Final Clean Rows,"392,617"
+Rows Removed,"149,292"
+Duplicates Removed,"6,007"
+Negative Qty Removed,"10,624"
+Missing CustomerID Removed,"133,361"
+New Columns Added,"4 (Revenue, Month, Year, DayOfWeek, Hour)"
+Total Revenue (£),"£8,885,586.15"
+Unique Customers,"4,338"
+Unique Products,"3,877"
+Countries,37
